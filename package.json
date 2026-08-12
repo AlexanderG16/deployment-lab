@@ -1,0 +1,24 @@
+{
+  "name": "deployment-lab",
+  "version": "1.0.0",
+  "description": "a url-shortener app with deployments tutorial",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlexanderG16/deployment-lab.git"
+  },
+  "keywords": [
+    "URL-Shortener",
+    "Deployment",
+    "Lab"
+  ],
+  "author": "AlexanderG16",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AlexanderG16/deployment-lab/issues"
+  },
+  "homepage": "https://github.com/AlexanderG16/deployment-lab#readme"
+}
